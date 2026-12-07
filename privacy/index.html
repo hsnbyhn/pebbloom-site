@@ -4,57 +4,95 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pebbloom - Privacy policy</title>
-<meta name="description" content="Pebbloom privacy policy: the app collects no data. No ads, no analytics, no account; progress stays on your device.">
+<meta name="description" content="Pebbloom privacy policy: no account, progress stays on your device. The free game shows ads from Google AdMob; Pebbloom Premium is an optional one-time purchase.">
 <link rel="icon" type="image/png" href="../assets/icon-256.png">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
+<!--
+  DRAFT FOR PEBBLOOM 1.1 (sprint item 11, 2026-12-02, branch feat/1.1-l10n). NOT PUBLISHED.
+  Source: docs/release/privacy-1.1-money.md + docs/monetization/plan-1.1.md section 4.5.
+  Publish only together with the 1.1 release (owner OK), never while 1.0.x is the live version.
+  Before publishing:
+  - set the effective date (the 1.1 release day);
+  - DONE 2026-12-06: Premium uses our own StoreKit 2 bridge (iOS) and Play Billing (Android), no Unity IAP; Android 1.1 ships with ads + Premium like iOS;
+  - no remote settings file is fetched in 1.1 (RemoteConfig is a hook only), so there is no GitHub request from the game.
+-->
 <main>
   <header class="site"><img src="../assets/icon-256.png" alt="Pebbloom app icon"><a href="../">Pebbloom</a></header>
 
   <h1>Privacy policy</h1>
   <p class="meta">App: Pebbloom for iPhone and Android (bundle ID and package name app.hsnbyhn.pebbloom)<br>
-  Responsible person: Hasan Bayhan, the individual developer who publishes Pebbloom<br>
+  Responsible person (controller): Hasan Bayhan, the individual developer who publishes Pebbloom<br>
   Contact: <a href="mailto:trillypops.app@gmail.com">trillypops.app@gmail.com</a><br>
-  Effective date: 22 November 2026 (applies to version 1.0 on iPhone and Android)</p>
+  Effective date: 16 December 2026 (applies to version 1.1 and later; versions 1.0 to 1.0.2 collected no data)</p>
 
   <div class="card">
     <h2 style="margin-top:0">The short version</h2>
-    <p>Pebbloom does not collect any data about you. There is no account and no sign-in. Your progress stays on your phone.</p>
+    <ul>
+      <li>There is no account and no sign-in. Your progress stays on your phone.</li>
+      <li>Since version 1.1 the game shows ads from Google AdMob. Google's ad software processes some technical data to show and measure ads (see <a href="#advertising">Advertising</a>). We do not receive it.</li>
+      <li>No ad SDK starts before you have solved 10 levels. Where the law asks for it, you are asked for consent first, and you can change your choice any time in Settings &gt; Privacy choices.</li>
+      <li>Pebbloom does not track you across other companies' apps or websites. It does not show Apple's tracking prompt and does not read your iPhone's advertising identifier.</li>
+      <li>Pebbloom Premium is an optional one-time purchase, handled by Apple or Google. We never see your payment details.</li>
+      <li>If you played Pebbloom before version 1.1, you never get ads between levels.</li>
+    </ul>
   </div>
 
   <h2>What stays on your device</h2>
-  <p>The game saves your level progress and stars, your daily and Zen progress, the tray you are playing (so you can continue where you left off), a few lifetime counts such as trays solved, which tips you have already seen, a random number used to shuffle Zen trays, and your settings (sound, haptics, appearance, Reduce Motion). This is stored only on your phone. It is not sent to us or to anyone else, and we cannot see it. If you delete the app, this data is deleted with it.</p>
+  <p>The game saves your level progress and stars, your daily and Zen progress, the tray you are playing (so you can continue where you left off), your pebbles and which element worlds are open, a few lifetime counts such as trays solved, which tips you have already seen, a random number used to shuffle Zen trays, and your settings (sound, haptics, appearance, Reduce Motion). Since version 1.1 it also saves whether you own Premium, whether you played before 1.1, and small ad counters (for example how many levels you solved since the last ad, and when the last ad ended) so it can keep ads rare. All of this is stored only on your phone. It is not sent to us, and we cannot see it. If you delete the app, this data is deleted with it.</p>
   <p>Your phone's own backups (iCloud or computer backups on iPhone, Google backup on Android) may include app data, depending on your Apple or Google settings. That is between you and Apple or Google; we do not receive it.</p>
 
-  <h2>What Pebbloom does not do</h2>
+  <h2 id="advertising">Advertising (Google AdMob)</h2>
+  <p>Pebbloom shows ads through Google AdMob, a service of Google (Google Ireland Limited in the EEA, UK and Switzerland; Google LLC elsewhere). There are two kinds:</p>
   <ul>
-    <li>No accounts or sign-in.</li>
-    <li>No advertising and no advertising identifier.</li>
-    <li>No analytics, tracking or profiling.</li>
-    <li>No in-app purchases.</li>
-    <li>No data sold or shared with anyone.</li>
-    <li>No access to your contacts, photos, location, camera or microphone. On Android the only permission is vibration, for the haptics you can switch off in Settings.</li>
-    <li>No network requests from the game. It works fully offline.</li>
+    <li><strong>Videos you choose to watch</strong>: one more flick when a try runs out of flicks, or a pebble (up to 3 a day). Nothing plays unless you tap it.</li>
+    <li><strong>Short ads between levels</strong>: at most one every 5 solved levels and a few minutes apart, never in your first levels, on your first day, after a missed try, in Zen or in the daily tray. Players who had Pebbloom before version 1.1 and Premium owners never get them.</li>
   </ul>
+  <p>To show, limit and measure ads and to prevent fraud, Google's ad software in the app processes technical data such as your IP address (from which an approximate location can be derived), an app-scoped device identifier, information about your device and the app, the ads you see and tap, and crash and performance diagnostics. Google acts under its own policies: see <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and <a href="https://policies.google.com/privacy">Google's privacy policy</a>. We do not receive this data, only summary reports from AdMob (for example how many ads were shown per country).</p>
+  <ul>
+    <li><strong>iPhone:</strong> Pebbloom does not ask for permission to track and never reads the advertising identifier (IDFA), so it stays zeroed.</li>
+    <li><strong>Android:</strong> Google's ad software may use the Android advertising ID. You can reset or delete it in your phone's settings (Privacy &gt; Ads, or Google &gt; Ads, depending on the phone).</li>
+    <li>Ads are limited to Google's "PG" content rating, and sensitive categories such as gambling and dating are blocked.</li>
+  </ul>
+
+  <h2>Your choices about ads</h2>
+  <ul>
+    <li><strong>EEA, UK and Switzerland</strong>, and US states with privacy laws that require it: Google's consent form asks for your choice the first time ads could start (after you have solved 10 levels, never when the app opens). If you do not consent, Google shows limited, non-personalised ads. Change your choice any time in <strong>Settings &gt; Privacy choices</strong>.</li>
+    <li><strong>Turkey</strong>: when your phone's first language is Turkish or its region is Turkey, the game asks Google for non-personalised ads only. See the Turkish notice below.</li>
+    <li>Everywhere: Pebbloom Premium removes the ads between levels. Videos stay optional for everyone.</li>
+  </ul>
+  <p>The legal basis for ads is your consent where the law requires it, and otherwise our legitimate interest in funding a free game with a small number of ads. Contextual, non-personalised ads still need the technical data above to be delivered.</p>
+
+  <h2>Purchases (Pebbloom Premium)</h2>
+  <p>Premium is a one-time purchase made through the App Store or Google Play. Apple or Google process the payment under their own privacy policies; we receive no name, card or payment details, only Apple's and Google's sales reports. The game asks the store itself whether you own Premium (Apple's StoreKit on iPhone, Google Play Billing on Android); no other company is involved. Restore purchases is in Settings. On iPhone, with Apple's Family Sharing, members of your family group can use Premium too.</p>
+
+  <h2>Reporting an ad</h2>
+  <p>If you see an ad that is inappropriate, use <strong>Settings &gt; Report an ad</strong> or the steps on the <a href="../support/#report-an-ad">support page</a>. If you email us, we use your email only to deal with the report and delete it when it is closed.</p>
 
   <h2>Links to this website</h2>
   <p>The Settings screen has links to this privacy policy and to the support page. Tapping one opens the page in your browser. The game does not send anything when you do this. This website is hosted on GitHub Pages; GitHub may process technical data such as your IP address when you visit it, under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>. We do not use cookies or analytics on this site.</p>
 
   <h2>TestFlight beta versions</h2>
-  <p>Beta versions shared through Apple's TestFlight may keep a local test log on the tester's phone: counts and kinds of play events (for example how many flicks a level took, or which hint step was used). It has no names, no dates and no device identifiers. The app never sends it. A tester can choose to send it to us with Settings &gt; Send test log, which opens the iOS share sheet. The App Store and Google Play versions of Pebbloom do not contain this test log.</p>
+  <p>Beta versions shared through Apple's TestFlight may keep a local test log on the tester's phone: counts and kinds of play events (for example how many flicks a level took, which hint step was used, or whether an ad was skipped by the rules). It has no names, no dates and no device identifiers. The app never sends it. A tester can choose to send it to us with Settings &gt; Send test log, which opens the iOS share sheet. The App Store and Google Play versions of Pebbloom do not contain this test log. Beta versions use Google's test ads.</p>
 
   <h2>Information from Apple and Google</h2>
   <p>Apple may collect information about downloads, crashes and usage under your own Apple settings (for example "Share with App Developers"); Apple's privacy policy covers that. On Android, Google Play may collect similar information under your Google settings, covered by Google's privacy policy. From Apple and Google we only receive crash reports and summary statistics that do not identify you.</p>
 
   <h2>Children</h2>
-  <p>Pebbloom is a puzzle game for a general audience. It collects no personal data from anyone, including children.</p>
+  <p>Pebbloom is a puzzle game for a general audience. It is not directed at children, and we do not knowingly process children's personal data. Ads are limited to Google's "PG" rating.</p>
+
+  <h2>How long data is kept</h2>
+  <p>Data on your phone stays until you delete the app. Google keeps ad data under its own retention rules (see Google's privacy policy). Emails to us are deleted when the conversation is done.</p>
 
   <h2>Your rights</h2>
-  <p>Under laws such as the EU and UK GDPR you have the right to ask what personal data we hold about you, and to have it corrected or deleted. Because Pebbloom does not collect personal data, we hold none about you. You can remove everything the game saved by deleting the app. If you email us, we use your email only to reply and delete it when the conversation is done. For any privacy question or request, contact Hasan Bayhan at <a href="mailto:trillypops.app@gmail.com">trillypops.app@gmail.com</a>. You also have the right to complain to your local data protection authority.</p>
+  <p>Under laws such as the EU and UK GDPR and Turkey's KVKK you have the right to ask what personal data we hold about you, and to have it corrected or deleted, to object, and to withdraw consent at any time (Settings &gt; Privacy choices). We hold no personal data about you from the game itself; for data processed by Google for ads, you can also use <a href="https://myadcenter.google.com/">Google's My Ad Center</a> and Google's own request forms. You can remove everything the game saved by deleting the app. For any privacy question or request, contact Hasan Bayhan at <a href="mailto:trillypops.app@gmail.com">trillypops.app@gmail.com</a>. You also have the right to complain to your local data protection authority (in Turkey: Kişisel Verileri Koruma Kurumu).</p>
+
+  <h2 lang="tr">Türkiye için aydınlatma metni (KVKK)</h2>
+  <p lang="tr">Veri sorumlusu: Hasan Bayhan (<a href="mailto:trillypops.app@gmail.com">trillypops.app@gmail.com</a>). Pebbloom hesap istemez; ilerlemen yalnızca telefonunda kalır. 1.1 sürümünden itibaren oyunda Google AdMob reklamları gösterilir. Telefonunun ilk dili Türkçe ya da bölgesi Türkiye ise oyun Google'dan yalnızca kişiselleştirilmemiş reklam ister. Reklamların gösterilmesi, sınırlanması, ölçülmesi ve sahteciliğin önlenmesi için Google'ın reklam yazılımı IP adresi (yaklaşık konum), uygulamaya özel cihaz tanımlayıcısı, cihaz ve uygulama bilgileri, görülen ve dokunulan reklamlar ile hata ve performans verilerini işler; bu veriler Google tarafından yurt dışına aktarılabilir ve Google'ın kendi politikalarına tabidir. Bu verileri biz almayız. Video izlemek her zaman isteğe bağlıdır; Pebbloom Premium seviye aralarındaki reklamları kaldırır. KVKK'nın 11. maddesindeki haklarını kullanmak için bize e-postayla yazabilirsin.</p>
 
   <h2>Changes</h2>
-  <p>Future versions may add features such as advertising, optional purchases or downloadable levels. Some of these may involve processing data (for example by an advertising partner). Before any such version is released, we will update this policy to say exactly what is collected, by whom and why, and update the App Store and Google Play privacy information. We will also tell you about the change in the app or on the store listings. The effective date at the top always shows the latest version of this policy.</p>
+  <p>If a future version changes what is processed or by whom, we will update this policy before that version is released, update the App Store and Google Play privacy information, and tell you about the change in the app or on the store listings. The effective date at the top always shows the latest version of this policy.</p>
 
   <footer><a href="../">Pebbloom</a> &middot; <a href="../support/">Support</a> &middot; &copy; 2026 Hasan Bayhan</footer>
 </main>
